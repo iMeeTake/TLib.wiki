@@ -52,6 +52,8 @@ Item hammer = TToolBuilder.axe("copper_hammer", ToolMaterials.IRON)
     .attackSpeed(-2.9f)
     .build();
 ```
+> 💡 **Note:** Durability is automatically handled by the tool material you provide (like `ToolMaterials.IRON`).  
+> You don't need to set `.maxDamage(...)` — it will be ignored.
 
 This automatically registers the item using your mod ID.
 
