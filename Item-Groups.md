@@ -51,6 +51,7 @@ ItemGroup group = TItemGroupBuilder.create("weapons")
 ```
 This registers the group in the creative inventory.
 
+
 ## 🌍 Localization
 
 TAPI automatically generates the localization key for your tab based on the ID you pass to .create(...).
