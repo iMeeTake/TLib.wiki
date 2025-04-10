@@ -19,7 +19,7 @@ This page will help you get started with using the library in your Fabric mod.
 TAPI is available on **Modrinth Maven**.  
 Add this to your `repositories` section:
 
-```groovy
+```java
 repositories {
 	maven {
 		name = "iMeeTake GitHub Maven"
@@ -41,7 +41,7 @@ dependencies {
 TAPI requires you to specify your mod ID at runtime.
 Do this once in your main mod initializer:
 
-```groovy
+```java
 import com.imeetake.tapi.TContext;
 
 public class MyMod implements ModInitializer {
