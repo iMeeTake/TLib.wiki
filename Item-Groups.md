@@ -42,6 +42,15 @@ Adds items to this creative tab.
 ```
 You can call .add() multiple times, or add many items at once.
 
+## 🏁 Finish with .buildAndRegister()
+```java
+ItemGroup group = TItemGroupBuilder.create("weapons")
+    .icon(ModItems.RUBY_SWORD)
+    .items(ModItems.RUBY_SWORD, ModItems.RUBY_AXE)
+    .buildAndRegister();
+```
+This registers the group in the creative inventory.
+
 ## 🌍 Localization
 
 TAPI automatically generates the localization key for your tab based on the ID you pass to .create(...).
@@ -62,14 +71,6 @@ Add it to your en_us.json like this:
 "itemGroup.yourmodid.weapons": "My Weapons"
 ```
 
-## 🏁 Finish with .buildAndRegister()
-```java
-ItemGroup group = TItemGroupBuilder.create("weapons")
-    .icon(ModItems.RUBY_SWORD)
-    .items(ModItems.RUBY_SWORD, ModItems.RUBY_AXE)
-    .buildAndRegister();
-```
-This registers the group in the creative inventory.
 
 ## ✅ Done!
 You now have a custom creative tab — clean, localizable, and fully registered through TAPI.
