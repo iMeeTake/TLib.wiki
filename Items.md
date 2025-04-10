@@ -36,6 +36,7 @@ Useful for things like bottles, special materials, tools.
 .maxCount(64) // Default for most items
 ```
 
+
 ### 💥 .maxDamage(int durability)
 
 Turns the item into a durable item — like tools or armor.
@@ -44,6 +45,7 @@ Once added, the item will show a durability bar and lose "damage" when used.
 .maxDamage(128) // 128 uses
 ```
 | Note: This doesn’t make the item a tool — it just gives durability to any item.
+
 
 ### 🏁 Final step: .build()
 
