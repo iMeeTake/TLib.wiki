@@ -44,7 +44,7 @@ Once added, the item will show a durability bar and lose "damage" when used.
 ```java
 .maxDamage(128) // 128 uses
 ```
-| Note: This doesn’t make the item a tool — it just gives durability to any item.
+> 💡 **Note:** This doesn't make the item a tool — it just gives durability to any item.
 
 
 ### 🏁 Final step: .build()
