@@ -21,14 +21,17 @@ Add this to your `repositories` section:
 
 ```groovy
 repositories {
-    maven { url = "https://api.modrinth.com/maven" }
+	maven {
+		name = "iMeeTake GitHub Maven"
+		url = "https://raw.githubusercontent.com/iMeeTake/tapi-maven/main/"
+	}
 }
 ```
 
 Then add the dependency in dependencies:
 ```groovy
 dependencies {
-    modImplementation("maven.modrinth:tapi:version") // version = 1.0.0-1.21.1, 1.2.3-1.21.5 etc.
+   modImplementation("com.imeetake:tapi:version") // version = 1.0.0-1.21.1, 1.2.3-1.21.5 etc.
 }
 ```
 
