@@ -44,15 +44,6 @@ Minecraft uses negative values, e.g. -2.8f for a normal pickaxe.
 ```
 >💡 Note: Higher negative value = slower attacks. Less negative = faster.
 
-## 🧩 Optional Options
-### 🔧 .maxDamage(int durability)
-Sets the durability of the tool — how many times it can be used before breaking.
-```java
-.maxDamage(512)
-```
-
-> 💡 Note: Durability is required for your tool to actually take damage.
-
 
 ## 🏁 Finish with .build()
 ```java
