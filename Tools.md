@@ -50,7 +50,6 @@ Minecraft uses negative values, e.g. -2.8f for a normal pickaxe.
 Item hammer = TToolBuilder.axe("copper_hammer", ToolMaterials.IRON)
     .damage(7)
     .attackSpeed(-2.9f)
-    .maxDamage(300)
     .build();
 ```
 
