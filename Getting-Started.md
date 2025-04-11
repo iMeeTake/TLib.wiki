@@ -7,7 +7,6 @@ This page will help you get started with using the library in your Fabric mod.
 
 ## ⚙️ Requirements
 
-- Minecraft **1.21.1** or **1.21.5**
 - Fabric Loader
 - Fabric API
 - Java 17 or higher
