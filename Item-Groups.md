@@ -1,6 +1,6 @@
 # Item Groups
 
-TAPI provides a clean way to create custom creative tabs using `TItemGroupBuilder`.  
+TLib provides a clean way to create custom creative tabs using `TItemGroupBuilder`.  
 You can set an icon, a localized name, and choose which items appear in the group.
 
 ---
@@ -54,7 +54,7 @@ This registers the group in the creative inventory.
 
 ## 🌍 Localization
 
-TAPI automatically generates the localization key for your tab based on the ID you pass to .create(...).
+TLib automatically generates the localization key for your tab based on the ID you pass to .create(...).
 
 For example:
 ```java
@@ -74,4 +74,4 @@ Add it to your en_us.json like this:
 
 
 ## ✅ Done!
-You now have a custom creative tab — clean, localizable, and fully registered through TAPI.
+You now have a custom creative tab — clean, localizable, and fully registered through TLib.
