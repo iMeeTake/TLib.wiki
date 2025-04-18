@@ -1,6 +1,6 @@
 # Items
 
-TAPI provides a fluent builder to create and register general items easily — no boilerplate, no manual registry calls.
+TLib provides a fluent builder to create and register general items easily — no boilerplate, no manual registry calls.
 
 ---
 
@@ -55,8 +55,8 @@ Item item = TItemBuilder.create("gem")
     .maxCount(32)
     .build();
 ```
-You don’t need to call Registry.register() manually — TAPI does that internally.
+You don’t need to call Registry.register() manually — TLib does that internally.
 
 
 ## ✅ That’s it!
-You now know how to create and register simple items with TAPI.
+You now know how to create and register simple items with TLib.
