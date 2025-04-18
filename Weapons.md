@@ -1,9 +1,9 @@
 # Weapons
 
-TAPI allows you to create and register swords using `TWeaponBuilder`.  
+TLib allows you to create and register swords using `TWeaponBuilder`.  
 Swords are melee weapons that use tool materials and apply attack attributes just like tools.
 
-You don’t need to subclass `SwordItem` or mess with attribute modifiers — TAPI handles it for you.
+You don’t need to subclass `SwordItem` or mess with attribute modifiers — TLib handles it for you.
 
 ---
 
