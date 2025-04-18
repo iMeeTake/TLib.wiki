@@ -15,7 +15,6 @@ This page will help you get started with using the library in your Fabric mod.
 
 ## 📦 1. Add TLib to your build.gradle
 
-TLib is available on **Modrinth Maven**.  
 Add this to your `repositories` section:
 
 ```groovy
