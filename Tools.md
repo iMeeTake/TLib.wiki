@@ -1,6 +1,6 @@
 # Tools
 
-TAPI makes it super easy to define and register tools like pickaxes, axes, shovels, and hoes — all using `TToolBuilder`.
+TLib makes it super easy to define and register tools like pickaxes, axes, shovels, and hoes — all using `TToolBuilder`.
 
 You don’t need to extend any classes manually — just choose the type, material, and attributes.
 
