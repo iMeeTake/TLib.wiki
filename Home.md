@@ -1,31 +1,36 @@
 # Welcome to TLib
 
-**TLib (Take's Lib)** is a developer-friendly library for Minecraft Fabric mods (1.21+).  
-It simplifies item registration with easy-to-use builders, helping you keep your code clean, readable, and version-independent.
+**TLib** (Take's Lib) is a utility-focused library for **Minecraft Fabric mods (1.21+)**.
 
-No matter if you're using Minecraft **1.21.1**, **1.21.5** or any other version, TLib works exactly the same.  
-No boilerplate. No duplicated logic. Just pure modding joy ✨
+It provides powerful tools to make your mod cleaner, simpler, and more maintainable.  
+Whether you're dealing with particles, sound, rendering, or other systems — TLib has you covered.
+
+> ✨ TLib works consistently across Minecraft `1.21.1`, `1.21.4`, and `1.21.5` — with more version support coming.
+
 
 ---
 
-## 🧱 What you can build
+## 🎯 What you can do with TLib
 
-With TLib, you can easily create:
+With TLib, you can easily:
 
-- 📦 Items — with `TItemBuilder`
-- 🪓 Tools (pickaxe, axe, shovel, hoe) — with `TToolBuilder`
-- 🗡️ Weapons (swords) — with `TWeaponBuilder`
-- 🗂️ Creative tabs — with `TItemGroupBuilder`
-- 🔮 *(More builders and utilities coming soon!)*
+- 🎇 Spawn and control particles (static, dynamic, shaped, directional)
+- 🧠 Register custom particle factories
+- 🔉 Play one-time or looped sounds
+- 🎥 Access camera view, FOV, and player perspective
+- 🌦️ Query biome, weather, night/day cycle
+- and much more
+
+> 🧩 **TLib is under active development and new utilities are added regularly.**
 
 ---
 
 ## 📚 Sections
 
-- 👉 [Getting Started](https://github.com/iMeeTake/TLib/wiki/Getting-Started)
-- 👉 [Items](https://github.com/iMeeTake/TLib/wiki/Items)
-- 👉 [Tools](https://github.com/iMeeTake/TLib/wiki/Tools)
-- 👉 [Weapons](https://github.com/iMeeTake/TLib/wiki/Weapons)
-- 👉 [Item Groups](https://github.com/iMeeTake/TLib/wiki/Item-Groups)
+- 👉 [Getting Started](Getting-Started)
+- ✨ [Particles](Particles)
+- 🔊 [Sound Management](Sound-Management)
+- 🎥 [Rendering Utilities](Rendering-Utilities)
+- 🌦️ [Environment Queries](Environment-Queries)
 
-More features are coming soon — TLib is just getting started 🚀
+More modules are coming soon — TLib is growing fast! 💥
