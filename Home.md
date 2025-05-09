@@ -5,7 +5,6 @@
 It provides powerful tools to make your mod cleaner, simpler, and more maintainable.  
 Whether you're dealing with particles, sound, rendering, or other systems — TLib has you covered.
 
-> ✨ TLib works consistently across Minecraft `1.21.1`, `1.21.4`, and `1.21.5` — with more version support coming.
 
 
 ---
