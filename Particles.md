@@ -1,6 +1,6 @@
 # Particle System
 
-TLib provides a powerful API for working with particles.
+TLib provides API for working with particles.
 
 ---
 
