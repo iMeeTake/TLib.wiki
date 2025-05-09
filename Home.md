@@ -33,3 +33,25 @@ With TLib, you can easily:
 - 🌦️ [Environment Queries](Environment-Queries)
 
 More modules are coming soon — TLib is growing fast! 💥
+
+
+---
+
+
+## 📦 Gradle Setup (GitHub Maven)
+
+Add the Maven repository to your `repositories` block:
+
+```gradle
+repositories {
+	maven {
+		name = "iMeeTake GitHub Maven"
+		url = "https://raw.githubusercontent.com/iMeeTake/tlib-maven/main/"
+	}
+}
+
+dependencies {
+    modImplementation("com.imeetake:tlib:version") // version = 1.0.0-1.21.1, 1.2.3-1.21.5 etc.
+}
+```
+
