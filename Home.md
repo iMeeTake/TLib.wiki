@@ -26,7 +26,6 @@ With TLib, you can easily:
 
 ## 📚 Sections
 
-- 👉 [Getting Started](Getting-Started)
 - ✨ [Particles](Particles)
 - 🔊 [Sound Management](Sound-Management)
 - 🎥 [Rendering Utilities](Rendering-Utilities)
