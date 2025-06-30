@@ -73,3 +73,31 @@ new TParticleFactoryProvider(spriteProvider, (world, x, y, z, dx, dy, dz) -> {
     return new MyParticle(world, x, y, z, dx, dy, dz);
 });
 ```
+
+---
+
+## Oriented Particles
+
+TLib introduces TOrientedParticle<T>, an abstract base class for particles that do not face the camera (i.e., non-billboard particles). These are useful for directional effects such as speed trails, flying streaks, or spell beams.
+
+Extend TOrientedParticle<T> and implement the buildGeometry() method:
+```java
+public class TrailParticle extends TOrientedParticle<TParticleEffectSimple> {
+    public TrailParticle(ClientWorld world, double x, double y, double z,
+                         double vx, double vy, double vz, SpriteProvider spriteProvider) {
+        super(world, x, y, z, vx, vy, vz, spriteProvider);
+    }
+
+    @Override 
+    protected void buildGeometry(VertexConsumer vc, Camera camera, float tickDelta) {
+        // Custom vertex logic here
+    }
+}
+```
+
+Then register the factory using:
+```java
+TParticles.registerOriented(MY_TYPE, TrailParticle::new);
+```
+
+This avoids billboard rotation and gives full vertex control for visual effects.
